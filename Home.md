@@ -9,4 +9,9 @@ Web technologies
 * Tomcat (Servlet Container)
 * GlassFish (Servlet Container Open-source)
 
+Java EE - Java Enterprise Edition
+=====================
+
+Java SE - Java Server Edition
+=====================
 
