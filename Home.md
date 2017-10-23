@@ -1,1 +1,1 @@
-Welcome to the servlet-example wiki!
+Welcome to the java custom wiki!
