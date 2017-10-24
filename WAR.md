@@ -10,3 +10,7 @@ Web Archive structure
       * Manifest.MF
    * jsp
    * index.jsp
+
+Result .WAR file from Maven
+==========================
+![](https://github.com/Pooky/servlet-example/blob/master/images/war_structure.JPG)
