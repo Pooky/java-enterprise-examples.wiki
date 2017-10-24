@@ -27,10 +27,3 @@ Java packing formats
 * [EAP](./EAP) - Enterprise Application Archive for Java EE
 
 
-
-Java EE - Java Enterprise Edition
-=====================
-
-Java SE - Java Server Edition
-=====================
-
