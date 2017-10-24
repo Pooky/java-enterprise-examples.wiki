@@ -2,9 +2,9 @@ Servlets are simple java scripts which allow handle, process or modify request a
 
 Servlet (really terrible name like) is basically the most simple interface in communication with WEB interface.
 When computer make request to WebServer, there is some software/service/container which catch this request and process it.
-This request could be file, image, folder or something else. The container need by some logic decide what he will do with it - refuse, forward, save as file or many others. After this decision, he send back to client response. 
+This request could be file, image, folder or something else. The container need by some logic decide what he will do with it - refuse, forward, save as file or many others. After this decision, he send back to client response.
 
-If we want to generate content dynamicly on server, we have to use some language which will do it. We have several options:
+Most of the time, we wan't to generate content dynamically on server, current date, greetings to differend person and so on. We need some language, which will tell server, what we wan't to do with content and how to handle requests and what to send as response. We have several options:
 
 | Server 		| Language
 | ------------ 	| --------------------------------
