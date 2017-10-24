@@ -11,8 +11,8 @@ Web technologies
 
 Build Tools
 ==================
-[Maven]() - repository based build tool
-[Ant](/Ant) - old similar to linux Make file 
+* [Maven]() - repository based build tool
+* [Ant](./Ant) - old similar to linux Make file 
 Eclipse - IDE for development
 
 Java EE - Java Enterprise Edition
