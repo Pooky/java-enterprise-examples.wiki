@@ -4,7 +4,7 @@ Servlet (really terrible name like) is basically the most simple interface in co
 When computer make request to WebServer, there is some software/service/container which catch this request and process it.
 This request could be file, image, folder or something else. The container need by some logic decide what he will do with it - refuse, forward, save as file or many others. After this decision, he send back to client response.
 
-Most of the time, we wan't to generate content dynamically on server, current date, greetings to differend person and so on. We need some language, which will tell server, what we wan't to do with content and how to handle requests and what to send as response. We have several options:
+Most of the time, we want to generate content dynamically on server, current date, greetings to different person and so on. We need some language, which will tell server, what we want to do with content and how to handle requests and what to send as response. We have several options:
 
 | Server 		| Language
 | ------------ 	| --------------------------------
@@ -14,7 +14,7 @@ Most of the time, we wan't to generate content dynamically on server, current da
 | NginX | Only static files
 
 In this case, Tomcat 7 is not really WebServer (or HTTP server) but Servlet and JSP Container which is fully complaint with Java Servlet specification.
-There is many versions, which have differend features, each version of Tomcat supports differend one. 
+There is many versions, which have different features, each version of Tomcat supports different one. 
 
 
 Links
