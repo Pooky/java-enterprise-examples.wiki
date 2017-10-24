@@ -17,6 +17,10 @@ In this case, Tomcat 7 is not really WebServer (or HTTP server) but Servlet and 
 There is many versions, which have differend features, each version of Tomcat supports differend one. 
 
 
+Links
+================
+* [Servlet Specification 3.0](http://download.oracle.com/otn-pub/jcp/servlet-3.0-fr-eval-oth-JSpec/servlet-3_0-final-spec.pdf)
+
 Servlet history
 ===============================
 |   VERSION   |      DATE      |   JAVA EE / JDK    |                             FEATURES / CHANGES                              |
