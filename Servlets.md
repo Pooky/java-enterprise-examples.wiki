@@ -11,6 +11,7 @@ Most of the time, we wan't to generate content dynamically on server, current da
 | Apache		| PHP, Perl, Python, Ruby, Rails
 | MS Server		| Asp.net
 | Tomcat 7 		| Java (Servlet, JSP)
+| NginX | Only static files
 
 In this case, Tomcat 7 is not really WebServer (or HTTP server) but Servlet and JSP Container which is fully complaint with Java Servlet specification.
 There is many versions, which have differend features, each version of Tomcat supports differend one. 
