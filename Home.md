@@ -6,8 +6,13 @@ Web technologies
 * Servlets
 * JSP (Java Server Pages)
 * JSF (Java Server Faces)
-* Tomcat (Servlet Container)
-* GlassFish (Servlet Container Open-source)
+
+Java Containers
+========================
+
+* [Tomcat](./Tomcat) (Servlet Container)
+* [GlassFish](./GlassFish) (Servlet Container Open-source)
+* [JBoss/Wildflay](./JBoss)
 
 Build Tools
 ==================
