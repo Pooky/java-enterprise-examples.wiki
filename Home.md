@@ -15,6 +15,14 @@ Build Tools
 * [Ant](./Ant) - old similar to linux Make file 
 * [Eclipse](./Eclipse) - IDE for development
 
+Java packing formats
+=======================
+* [JAR](./JAR) - simple JAR (Java Archive) for common libraries or runable programs 
+* [WAR](./WAR) - Web Application Archive
+* [EAP](./EAP) - Enterprise Application Archive for Java EE
+
+
+
 Java EE - Java Enterprise Edition
 =====================
 
