@@ -1,5 +1,9 @@
 Maven is build tool for java, which use repository and packing system like APT-GET in Linux distribution.
 
+Very nice cheatsheet for maven: https://blogs.sap.com/2016/09/12/mvn/
+
+
+
 * Link: https://maven.apache.org/
 * Download: https://maven.apache.org/download.cgi
 * Instal: https://maven.apache.org/install.html
