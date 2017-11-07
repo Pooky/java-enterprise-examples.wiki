@@ -4,6 +4,8 @@ Servlet (really terrible name like) is basically the most simple interface in co
 When computer make request to WebServer, there is some software/service/container which catch this request and process it.
 This request could be file, image, folder or something else. The container need by some logic decide what he will do with it - refuse, forward, save as file or many others. After this decision, he send back to client response.
 
+Very nice description is also here: http://eriklievaart.com/blog/cgi2.html
+
 Most of the time, we want to generate content dynamically on server, current date, greetings to different person and so on. We need some language, which will tell server, what we want to do with content and how to handle requests and what to send as response. We have several options:
 
 | Server 		| Language
