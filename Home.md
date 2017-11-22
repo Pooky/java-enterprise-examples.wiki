@@ -1,4 +1,4 @@
-Welcome to the java custom wiki!
+Welcome to the Java Overview Wiki!
 
 Web technologies
 ===================
@@ -25,5 +25,9 @@ Java packing formats
 * [JAR](./JAR) - simple JAR (Java Archive) for common libraries or runable programs 
 * [WAR](./WAR) - Web Application Archive
 * [EAP](./EAP) - Enterprise Application Archive for Java EE
+
+Java security
+========================
+* Shiro - management and authorization
 
 
