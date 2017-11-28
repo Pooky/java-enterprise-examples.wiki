@@ -5,7 +5,7 @@ Simply put, when your computer or any other want to load remote website, it will
 
 Very nice description is also here: http://eriklievaart.com/blog/cgi2.html
 
-In many times we want Web Server to generate some dynamic content. Like file with current date, greetings to logged person, shop order and others. To achieve this, we need to use some programing language, to tell Web Server what to do. 
+In many times we want Web Server to generate some dynamic content. Like file with current date, greetings to logged person, shop order and others. To achieve this we need to use some programing language to tell Web Server what to do. 
 
 We have several options:
 
