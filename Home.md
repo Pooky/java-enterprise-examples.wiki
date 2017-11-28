@@ -30,6 +30,6 @@ Java packing formats
 
 Java security
 ========================
-* Shiro - management and authorization
+* [Shiro](https://shiro.apache.org/) - management and authorization
 
 
