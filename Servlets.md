@@ -19,6 +19,25 @@ We have several options:
 In this case, Tomcat 7 is not really WebServer (or HTTP server) but Servlet and JSP Container which is fully complaint with Java Servlet specification.
 There is many versions, which have different features, each version of Tomcat supports different one. 
 
+Servlet example:
+
+`
+
+@WebServlet(
+      asyncSupported = false, 
+      name = "MainController",
+      urlPatterns = {"/MainController"}
+)
+public class MainServlet extends HttpServlet {
+
+	@Override
+	protected void doGet(HttpServletRequest req, HttpServletResponse resp) throws ServletException, IOException {
+		resp.getWriter().write("Hello world!");
+	}
+
+}
+
+`
 
 Links
 ================
