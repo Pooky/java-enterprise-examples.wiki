@@ -1,8 +1,7 @@
-Servlets are simple java scripts which allow handle, process or modify request and response. 
+Servlets are simple java scripts which allow handle, process or modify request and response with HTTP protocol. 
+This Servlet Technology is basically the most simplest java interface in communication between server and client through network HTTP standard. 
 
-This Servlet Technology is basically the most simplest java interface in communication between server and client through network. When computer make request to Server (WebServer, FTPServer, etc.) there is some service which listen on specific port, to which is this request forwarded, notice this request, process it and usually return response. 
-
-This request could be file, image, folder or something else. The container need by some logic decide what he will do with it - refuse, forward, save as file or many others. After this decision, he send back to client response.
+When computer make request to Server (WebServer, FTPServer, etc.) there is some service (container) which listen on specific port, to which is this request forwarded, notice this request, process it and usually return response. This request could be file, image, folder or something else. The service (container) need by some logic decide what he will do with the incoming request. The request can be forwarded, rejected, processed and many others. 
 
 Very nice description is also here: http://eriklievaart.com/blog/cgi2.html
 
