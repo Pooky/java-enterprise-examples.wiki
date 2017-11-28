@@ -1,1 +1,1 @@
-![Tomcat Welcome]( servlet-example/images/tomcat-sreen.JPG )
+![Tomcat Welcome]( https://github.com/Pooky/servlet-example/blob/master/images/tomcat-sreen.JPG )
