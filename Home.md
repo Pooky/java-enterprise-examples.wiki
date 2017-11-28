@@ -25,7 +25,7 @@ Build Tools
 Java packing formats
 =======================
 * [JAR](./JAR) - simple JAR (Java Archive) for common libraries or runable programs 
-* [WAR](./WAR) - Web Application Archive
+* [WAR](./WAR-Structure) - Web Application Archive
 * [EAP](./EAP) - Enterprise Application Archive for Java EE
 
 Java security
