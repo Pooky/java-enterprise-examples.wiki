@@ -21,17 +21,29 @@ There is many versions, which have different features, each version of Tomcat su
 
 Servlet example:
 
-`
-public class MainServlet extends HttpServlet {
-
-	@Override
-	protected void doGet(HttpServletRequest req, HttpServletResponse resp) throws ServletException, IOException {
-		resp.getWriter().write("Hello world!");
+	package my.app;
+	
+	import java.io.IOException;
+	
+	import javax.servlet.ServletException;
+	import javax.servlet.annotation.WebServlet;
+	import javax.servlet.http.HttpServlet;
+	import javax.servlet.http.HttpServletRequest;
+	import javax.servlet.http.HttpServletResponse;
+	
+	@WebServlet(
+		asyncSupported = false, 
+		name = "MainServlet",
+		urlPatterns = {"/MainController"}
+	)
+	public class MainServlet extends HttpServlet {
+	
+		@Override
+		protected void doGet(HttpServletRequest req, HttpServletResponse resp) throws ServletException, IOException {
+			resp.getWriter().write("Hello world!");
+		}
+	
 	}
-
-}
-
-`
 
 Links
 ================
