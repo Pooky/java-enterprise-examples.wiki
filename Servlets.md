@@ -1,8 +1,13 @@
 Servlets are simple java technology which allow handle, process or modify request and response with HTTP protocol. 
 
-When computer make request to remote server, on that server need to run some some service (container) which will listen on specific port, to which is this request forwarded. After this service notice this request, it is processed by some logic and usually response is returned. This request could be file, image, folder or something else. The service need by some logic decide what he will do with the incoming request. The request can be forwarded, rejected, processed or ignored. 
+
+Simply put, when your computer or any other want to load remote website, it will make request through network to server, on which is this content hosted. On this remote server usually run some service or container, which act as Web Server. 
+
+This Web Server does basically really simple thing. It listen on specific port and process incoming request and usually return response. This request could be file, image, folder or something else.
 
 Very nice description is also here: http://eriklievaart.com/blog/cgi2.html
+
+The service need by some logic decide what he will do with the incoming request. The request can be forwarded, rejected, processed or ignored. 
 
 Most of the time, we want to generate content dynamically on server, current date, greetings to different person and so on. We need some language, which will tell server, what we want to do with content and how to handle requests and what to send as response. We have several options:
 
