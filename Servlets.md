@@ -22,12 +22,6 @@ There is many versions, which have different features, each version of Tomcat su
 Servlet example:
 
 `
-
-@WebServlet(
-      asyncSupported = false, 
-      name = "MainController",
-      urlPatterns = {"/MainController"}
-)
 public class MainServlet extends HttpServlet {
 
 	@Override
