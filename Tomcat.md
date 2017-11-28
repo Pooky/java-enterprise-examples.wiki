@@ -1,0 +1,1 @@
+![Tomcat Welcome]( servlet-example/images/tomcat-sreen.JPG )
