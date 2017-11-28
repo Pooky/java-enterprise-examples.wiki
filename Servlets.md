@@ -1,6 +1,6 @@
 Servlets are simple java scripts which allow handle, process or modify request and response. 
 
-Servlet is basically the most simplest interface in communication with WEB interface.
+Servlet is basically the most simplest interface in communication between server and client through network.
 When computer make request to WebServer, there is some software/service/container which catch this request and process it.
 This request could be file, image, folder or something else. The container need by some logic decide what he will do with it - refuse, forward, save as file or many others. After this decision, he send back to client response.
 
