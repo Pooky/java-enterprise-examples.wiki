@@ -32,4 +32,11 @@ Java security
 ========================
 * [Shiro](https://shiro.apache.org/) - management and authorization
 
+Web services
+======================
+* JAX-RS Java API for RESTful Web Services
+* JAX-WS Java API for XML Web Services
 
+XML
+======================
+* JAXB
