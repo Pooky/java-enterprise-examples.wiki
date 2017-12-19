@@ -38,7 +38,11 @@ README.txt |	Project's readme
 
 Maven test command
 ====================
+Maven can run test for you. You can use "mvn test" to run tests.
+
 By default Maven uses the following naming conventions when looking for tests to run:
+
+Folder: src/test/java
 
     Test*
     *Test
