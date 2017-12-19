@@ -35,3 +35,14 @@ LICENSE.txt |	Project's license
 NOTICE.txt |	Notices and attributions required by libraries that the project depends on
 README.txt |	Project's readme
 
+
+Maven test command
+====================
+By default Maven uses the following naming conventions when looking for tests to run:
+
+    Test*
+    *Test
+    *TestCase
+
+Your test class doesn't follow these conventions. You should rename it or configure Maven Surefire Plugin to use another pattern for test classes.
+
