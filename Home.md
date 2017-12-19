@@ -39,4 +39,10 @@ Web services
 
 XML
 ======================
-* JAXB
+* [JAXB](./JAXB) Java Entity to XML translator
+
+Database
+====================
+* Java Persistence
+* Hibernate
+
