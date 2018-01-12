@@ -1,8 +1,8 @@
 Welcome to the Java Overview Wiki!
 
 * [Java Enterprise Edition](Java-EE-(Enterprise-Edition))
-* [Java Web Technologies](Java-for-Web)
-
+* [Java for Webdevelopment](Java-for-Web)
+* [Java Ecosystem and Tools](Java-Ecosystem-and-Tools]
 Java Containers
 ========================
 
