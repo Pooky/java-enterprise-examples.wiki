@@ -1,0 +1,1 @@
+With love from [Pooky](http://pooky.cz)
