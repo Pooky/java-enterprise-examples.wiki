@@ -1,7 +1,7 @@
 Welcome to the Java Overview Wiki!
 
 * [Java Enterprise Edition](Java-EE-(Enterprise-Edition))
-* [Java Web Technologies](Java for Web)
+* [Java Web Technologies](Java-for-Web)
 
 Java Containers
 ========================
