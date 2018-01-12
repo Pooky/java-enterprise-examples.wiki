@@ -1,10 +1,10 @@
 Welcome to the Java Overview Wiki!
 
-[Java Enterprise Edition](Java EE)
+
 
 Web technologies
 ===================
-
+* [Java Enterprise Edition](Java EE)
 * [Servlets](./Servlets) - Simple scripts for handling request and response.
 * JSP (Java Server Pages)
 * JSF (Java Server Faces)
