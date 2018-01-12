@@ -1,6 +1,6 @@
 Welcome to the Java Overview Wiki!
 
-[Java Enterprise Edition](JavaEE)
+[Java Enterprise Edition](Java-EE-(Enterprise-Edition))
 
 Web technologies
 ===================
