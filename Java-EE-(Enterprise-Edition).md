@@ -10,4 +10,3 @@ Container or library will after that create the new instance of Class instead of
 
 
 * https://mobiarch.wordpress.com/2013/01/11/spring-di-and-cdi-comparative-study/
-* http://docs.jboss.org/weld/reference/latest/en-US/html/ - CDI (Context and Dependency Injection)
