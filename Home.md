@@ -6,7 +6,7 @@ Welcome to the Java Overview Wiki!
 
 Java security
 ========================
-Management and authorization - link: (https://shiro.apache.org/)
+Management and authorization - link: https://shiro.apache.org/
 
 Web services
 ======================
