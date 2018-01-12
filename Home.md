@@ -8,3 +8,8 @@ Java security
 ========================
 Management and authorization - link: https://shiro.apache.org/
 
+# Java Blogs
+* https://randling.wordpress.com/
+* https://mobiarch.wordpress.com/
+* http://www.byteslounge.com/
+
