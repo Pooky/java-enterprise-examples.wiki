@@ -1,0 +1,5 @@
+JBoss is Java EE Application Server implementation from RedHat. There are other alternatives like WebSphere and GlassFish.
+
+# WELD
+
+Context and Dependency Injection implementation from JBOSS
