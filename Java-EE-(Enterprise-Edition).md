@@ -10,3 +10,18 @@ Container or library will after that create the new instance of Class instead of
 
 
 * https://mobiarch.wordpress.com/2013/01/11/spring-di-and-cdi-comparative-study/
+
+
+Web services
+======================
+* JAX-RS Java API for RESTful Web Services 
+* JAX-WS Java API for XML Web Services
+
+XML
+======================
+* [JAXB](./JAXB) Java Entity to XML translator
+
+Database
+====================
+* Java Persistence
+* Hibernate
