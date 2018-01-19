@@ -25,3 +25,8 @@ Database
 ====================
 * Java Persistence
 * Hibernate
+
+Java security
+========================
+Management and authorization - link: https://shiro.apache.org/
+
