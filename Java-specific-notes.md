@@ -41,7 +41,7 @@ String a = new String("19");
 // And one more
 String a = String.valueOf("19");
 ````
-In above example, we use different possibilities how to create String. **Every time we creating new String, even if the value of the String is same as previous!** That's really important. What is happenening behind the scene is something like this:
+In above example, we use different possibilities how to create String. **Every time we creating new String, even if the value of the String is same as previous!** That's really important. What is happening behind the scene is something like this:
 ````
 Variable a = empty;
 
