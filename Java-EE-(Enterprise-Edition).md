@@ -6,12 +6,12 @@ This standards are mainly abstracts. They describe how it should work and then t
 
 
 
-| Version | Name | Released | Description |
-| --- | --- | --- | --- |
-| Java EE 9 | J4EE, Eclipse Enterprise for Java | unknown| Eclipse Foundation taking over development |
-| Java EE 8 | [Java EE 8, JSR 366 (Java Specification Request)](https://jcp.org/en/jsr/detail?id=366) | 18 Sep, 2017| Maintaned by Oracle |
-| Java EE 7 | [Java EE 7, JSR 342 (Java Specification Request)](https://jcp.org/en/jsr/detail?id=342) | 28 May, 2013|  |
-| Java EE 6 | [Java EE 6, JSR 316 (Java Specification Request)](https://jcp.org/en/jsr/detail?id=316) | 10 Dec, 2009 |  |
+| Version | Name | Released |
+| --- | --- | --- |
+| Java EE 9 | J4EE, Eclipse Enterprise for Java | unknown |
+| Java EE 8 | [Java EE 8, JSR 366 (Java Specification Request)](https://jcp.org/en/jsr/detail?id=366) | 18 Sep, 2017 |
+| Java EE 7 | [Java EE 7, JSR 342 (Java Specification Request)](https://jcp.org/en/jsr/detail?id=342) | 28 May, 2013 |
+| Java EE 6 | [Java EE 6, JSR 316 (Java Specification Request)](https://jcp.org/en/jsr/detail?id=316) | 10 Dec, 2009 |
 
 
 
