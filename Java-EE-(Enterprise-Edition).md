@@ -2,8 +2,7 @@ Java Enterprise Edition
 ====================
 Java EE is set of standards which was developed by Java Community and the aim is to enable better development of bigger (enterprise application) and also to decouple and split logic of application. 
 
-This standards are mainly abstracts. They describe how it should work and then the implementation is dependent on the company, which develop the solution. 
-
+This standards are mainly abstracts. Many ares of this standards is implemented differently, by various companies (vendors).
 
 
 | Version | Name | Released |
