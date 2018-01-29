@@ -13,11 +13,14 @@ This standards are mainly abstracts. They describe how it should work and then t
 | Java EE 7 | [Java EE 7, JSR 342 (Java Specification Request)](https://jcp.org/en/jsr/detail?id=342) | 28 May, 2013 |
 | Java EE 6 | [Java EE 6, JSR 316 (Java Specification Request)](https://jcp.org/en/jsr/detail?id=316) | 10 Dec, 2009 |
 
-
-
-
-
-
+Main concepts
+==================
+* Containers
+* Dependency Injection
+* Persistence
+* Servlets
+* XML Binding
+* Web-Services
 
 Dependency Injection (DI)
 ==========================
@@ -34,11 +37,11 @@ Web services
 * JAX-RS Java API for RESTful Web Services 
 * JAX-WS Java API for XML Web Services
 
-XML
+XML Binding
 ======================
 * [JAXB](./JAXB) Java Entity to XML translator
 
-Database
+Persistence
 ====================
 * Java Persistence
 * Hibernate
