@@ -1,8 +1,23 @@
-Java EE
+Java Enterprise Edition
 ====================
-Java Enterprise Edition is set of standards which should enable to decouple and split logic of application.
+Java EE is set of standards which was developed by Java Community and the aim is to enable better development of bigger (enterprise application) and also to decouple and split logic of application. 
 
-Current version: 
+This standards are mainly abstracts. They describe how it should work and then the implementation is dependent on the company, which develop the solution. 
+
+
+
+| Version | Name | Released | Description |
+| --- | --- | --- | --- |
+| Java EE 9 | J4EE, Eclipse Enterprise for Java | unknown| Eclipse Foundation taking over development |
+| Java EE 8 | [Java EE 8, JSR 366 (Java Specification Request)](https://jcp.org/en/jsr/detail?id=366) | 18 Sep, 2017| Maintaned by Oracle |
+| Java EE 7 | [Java EE 7, JSR 342 (Java Specification Request)](https://jcp.org/en/jsr/detail?id=342) | 28 May, 2013|  |
+| Java EE 6 | [Java EE 6, JSR 316 (Java Specification Request)](https://jcp.org/en/jsr/detail?id=316) | 10 Dec, 2009 |  |
+
+
+
+
+
+
 
 Dependency Injection (DI)
 ==========================
