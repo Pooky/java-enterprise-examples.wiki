@@ -2,6 +2,8 @@ Java EE
 ====================
 Java Enterprise Edition is set of standards which should enable to decouple and split logic of application.
 
+Current version: 
+
 Dependency Injection (DI)
 ==========================
 Don't use application to create new instance of class like "new Class()". Dependency Injection delegate this to Container or some other library to inject this instance into variable. Usually you need to configure it and correctly setup annotation for the variables, which need to be setup.
