@@ -12,7 +12,7 @@ This standards are mainly abstracts. Many ares of this standards is implemented 
 | Java EE 7 | [Java EE 7, JSR 342 (Java Specification Request)](https://jcp.org/en/jsr/detail?id=342) | 28 May, 2013 |
 | Java EE 6 | [Java EE 6, JSR 316 (Java Specification Request)](https://jcp.org/en/jsr/detail?id=316) | 10 Dec, 2009 |
 
-Main concepts
+Main ideas of Java EE
 ==================
 * Containers
 * Dependency Injection
