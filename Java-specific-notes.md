@@ -12,7 +12,7 @@ Main aspects of this language are:
 * Java try to enforce good programing patterns, sometimes for cost of over complexity. 
 * Java use many programming methods and technology, which should help to make programing easy. Sometimes it does the work and sometimes it's just not working - see Java Applets, Java2EE and other dead java projects.
 
-Some use full tips for people, who are new to Java or they wan't to learn it:
+Some use full tips for people, who are new to Java :) 
 
 [Java Programming Patterns](Java-programming-patterns)
 
