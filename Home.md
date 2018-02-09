@@ -10,4 +10,5 @@ Welcome to the Java Overview Wiki!
 * https://randling.wordpress.com/
 * https://mobiarch.wordpress.com/
 * http://www.byteslounge.com/
+* https://www.infoq.com/
 
