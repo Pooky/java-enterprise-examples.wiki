@@ -15,6 +15,7 @@ Main aspects of this language are:
 Some use full tips for people, who are new to Java:
 
 * [Java objects and how they can change](Immutable-and-Not-Immutable-objects)
+* Java Layers
 
 
      
