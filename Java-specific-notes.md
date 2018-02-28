@@ -1,4 +1,4 @@
-Java as a language is really specific like any other. 
+Java is programming language as any other. When you get first in contact with Java you be aware of this characteristics of this specifics language. 
 
 Main aspects of this language are: 
 
