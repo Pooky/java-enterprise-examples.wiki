@@ -1,1 +1,7 @@
-Java world use some of very common abbrevations. 
+Java world use some of very common abbrevations. There is list of the most used:
+
+* DTO = Data Transfer Object (view model)
+* DAO = Data Access Object (data model)
+* Persistance = Saving data to db
+* POJO = Plain old java object (just a class)
+* Bean = Class with setters, getters and variables. 
