@@ -1,0 +1,1 @@
+Java world use some of very common abbrevations. 
