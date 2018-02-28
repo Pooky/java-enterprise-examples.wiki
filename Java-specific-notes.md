@@ -14,6 +14,8 @@ Main aspects of this language are:
 
 Some use full tips for people, who are new to Java :) 
 
+
+
 [Java Programming Patterns](Java-programming-patterns)
 
 
