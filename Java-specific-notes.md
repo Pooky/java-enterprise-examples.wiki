@@ -16,7 +16,7 @@ Some use full tips for people, who are new to Java :)
 
 
 
-[Java Programming Patterns](Java-programming-patterns)
+[Immutable and Not-Immutable objects](Immutable and Not-Immutable objects)
 
 
      
