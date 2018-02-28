@@ -5,7 +5,7 @@ Java is objected oriented, that's kind of different from functional programing. 
 
 **Immutable and Not-Immutable objects**
 
-I don't know, who design java terminology but I never understand, why they use this fancy world. It's much better to replace it with different **changeless** or **unalterable**. So Immutable is changeless, unalterable. That mean, not possible to change. 
+I don't know, who design java terminology but I never understand, why they use this fancy world. It's much better to replace it with different __changeless__ or __unalterable__. So Immutable is changeless, unalterable. That mean, not possible to change. 
 
 What does that mean?
 
