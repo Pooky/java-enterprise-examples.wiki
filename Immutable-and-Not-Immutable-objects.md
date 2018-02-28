@@ -1,5 +1,5 @@
 
-**Java programming patterns**
+**Java objects**
 
 Java is objected oriented, that's kind of different from functional programing. Everything in Java is object, except from some specific cases. Let's talk about Immutable and Not-Immutable objects. 
 
