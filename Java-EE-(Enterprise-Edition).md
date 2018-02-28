@@ -49,3 +49,7 @@ Java security
 ========================
 Management and authorization - link: https://shiro.apache.org/
 
+Java Mapping
+================
+Dozer
+
