@@ -13,6 +13,7 @@ Main ideas of Java EE
 * XML Binding
 * Web-Services
 * Transactions
+* CDI
 
 Dependency Injection (DI)
 ==========================
