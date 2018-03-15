@@ -17,6 +17,5 @@ Very specific is file [web.xml](./Web.xml). This file used to be required but si
    * jsp
    * index.jsp
 ```
-Result .WAR file from Maven
-==========================
-![](https://github.com/Pooky/servlet-example/blob/master/images/war_structure.JPG)
+
+![Result .WAR file from Maven](https://github.com/Pooky/java-examples/blob/master/wiki/images/war_structure.JPG)
