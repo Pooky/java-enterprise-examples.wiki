@@ -18,12 +18,9 @@ Install is really simple.
 Maven snippets
 ======================
 
-> mvn archetype:generate -DarchetypeArtifactId=maven-archetype-quickstart
-
-> mvn install -Dmaven.test.skip=true
-
-> mvn clean install
-
+`mvn archetype:generate -DarchetypeArtifactId=maven-archetype-quickstart`
+`mvn install -Dmaven.test.skip=true`
+`mvn clean install`
 
 Maven folder structure
 =========================
