@@ -19,7 +19,9 @@ Maven snippets
 ======================
 
 > mvn archetype:generate -DarchetypeArtifactId=maven-archetype-quickstart
+
 > mvn install -Dmaven.test.skip=true
+
 > mvn clean install
 
 
