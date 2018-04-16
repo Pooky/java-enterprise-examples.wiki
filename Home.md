@@ -6,7 +6,7 @@ My origins come from web-development where I gain a lot of experience with dynam
 
 For example, in web development you have browser which is great analogy to Java Virtual Machine. It's some emulated world which should in theory work same but many vendors/companies modify it for their purpose. Remember browser wars where fight IE, Firefox, Chrome and Opera. It's similar to Java Ecosystem, where fight GlassFish, Wildfly, Spring and J2EE. 
 
-To make some seance from that web community agrees on some standards which everyone uses - World Wide Web Consortium (W3C). In Java it is exactly same only name of the community is Java Community Process or Eclipse Foundation. 
+To make some sense from that web community agrees on some standards which everyone uses - World Wide Web Consortium (W3C). In Java it is exactly same only name of the community is Java Community Process or Eclipse Foundation. 
 
 * [Java Specific Notes](Java-specific-notes)
 * [Java Enterprise Edition (Java EE)](Java-EE-(Enterprise-Edition))
