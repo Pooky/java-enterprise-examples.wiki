@@ -1,4 +1,4 @@
-Java world use some of very common abbrevations. There is list of the most used:
+Java world use some of very common abbreviations. There is list of the most used:
 
 * DTO = Data Transfer Object (view model)
 * DAO = Data Access Object (data model)
