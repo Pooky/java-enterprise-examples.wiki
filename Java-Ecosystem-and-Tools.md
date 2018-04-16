@@ -3,7 +3,7 @@
 
 * [Tomcat](./Tomcat) (Servlet Container)
 * [GlassFish](./GlassFish) (Servlet Container Open-source)
-* [JBoss/Wildflay](./JBoss)
+* [JBoss/Wildfly](./JBoss)
 
 # Build Tools
 
