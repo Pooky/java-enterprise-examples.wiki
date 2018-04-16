@@ -17,3 +17,10 @@ Get EM by dependency injection.
 # JAX-WS (JAX WEBSERVICE)
 
  https://docs.jboss.org/author/display/JBWS/JAX-WS+Tools
+
+# Snippets
+
+`mvn wildfly:deploy`
+
+
+
