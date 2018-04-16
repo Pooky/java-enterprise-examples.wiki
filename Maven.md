@@ -24,8 +24,11 @@ Maven snippets
 
 `mvn clean install`
 
-Maven folder structure
+Maven default folder structure
 =========================
+For maven project you have to use this specific structure, otherwise maven will not know, where are your files located and will not include them in result archive. 
+
+
 Folder location  | Folder description
 ---------------- | --------------------
 src/main/java |	 Application/Library sources
