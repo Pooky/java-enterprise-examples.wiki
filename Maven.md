@@ -24,6 +24,9 @@ Maven snippets
 
 `mvn clean install`
 
+`mvn dependency:tree > dep.tree`
+
+
 Maven default folder structure
 =========================
 For maven project you have to use this specific structure, otherwise maven will not know, where are your files located and will not include them in result archive. 
