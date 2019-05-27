@@ -1,1 +1,1 @@
-With love from [Pooky](http://pooky.cz)
+With love from [Pooky](http://softwarecraft.cz)
