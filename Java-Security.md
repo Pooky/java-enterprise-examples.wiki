@@ -1,7 +1,12 @@
 TLS and SSL
 ---------------
+On this page will be important information about Java Security. Mostly regarding the TLS and SSL protocols (ciphers).
 
-Java 6u45 (SAP PI)
+**Java 6u45 (SAP PI)**
+
+Java 6 is very specific and currently support only TLS 1.0, SSL 2 and SSL 3
+
+
 
 Protocols
 TLS 1.0	Yes
